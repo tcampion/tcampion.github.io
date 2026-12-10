@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tim Campion, mathematician working in higher category theory and homotopy theory. Research, papers, and contact.">
+<title>Tim Campion | Mathematics</title>
+<style>
+  :root { color-scheme: light; --bg: #f8fafc; --paper: #fff; --ink: #15243a; --muted: #49576b; --blue: #174f97; --line: #cbd6e2; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 system-ui, sans-serif; }
+  a { color: var(--blue); text-underline-offset: .18em; text-decoration-thickness: .07em; overflow-wrap: anywhere; }
+  a:hover { text-decoration-thickness: .13em; }
+  a:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; border-radius: 2px; }
+  .shell { width: min(960px, calc(100% - 3rem)); margin: auto; }
+  header { background: var(--paper); border-top: 5px solid var(--blue); border-bottom: 1px solid var(--line); }
+  nav { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-block: 1.2rem; font-size: .9375rem; }
+  nav a { text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  nav ul, .links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .45rem 1.25rem; }
+  h1, h2 { font-family: Georgia, serif; font-weight: normal; line-height: 1.04; margin: 0; text-wrap: balance; }
+  h1 { font-size: clamp(3.1rem, 8vw, 6rem); letter-spacing: -.055em; }
+  h2 { font-size: clamp(1.75rem, 4vw, 2.15rem); letter-spacing: -.035em; }
+  h3 { font-size: 1.02rem; margin: 0 0 .75rem; }
+  .hero { padding-block: clamp(2rem, 7vw, 4.5rem); }
+  .eyebrow { color: var(--blue); margin: 0 0 .65rem; font-size: .875rem; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; }
+  .intro { max-width: 46rem; margin-block: 1rem 1.15rem; font-size: clamp(1.12rem, 2.2vw, 1.35rem); }
+  .bio { max-width: 44rem; color: var(--muted); margin: 0 0 1.3rem; }
+  main section:not(.hero) { display: grid; grid-template-columns: minmax(9rem, .7fr) minmax(0, 2.3fr); gap: 1rem 2rem; padding-block: 2rem; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+  .details p { margin: 0 0 .9rem; }
+  .details p:last-child { margin-bottom: 0; }
+  .papers { padding: 0; margin: 0; list-style: none; }
+  .papers li { padding: .65rem 0; border-bottom: 1px solid var(--line); }
+  .papers li:first-child { padding-top: 0; }
+  .papers li:last-child { padding-bottom: 0; border: 0; }
+  .papers strong { display: block; font-weight: 620; }
+  .papers span { color: var(--muted); font-size: .9375rem; }
+  .papers a { font-size: .9375rem; white-space: nowrap; }
+  .preprints { margin-top: 1.7rem; }
+  footer { padding-block: 1.2rem 2.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; }
+  @media (max-width: 620px) { .shell { width: calc(100% - 2rem); } main section:not(.hero) { grid-template-columns: 1fr; padding-block: 1.5rem; } }
+  @media print { nav, footer { display: none; } body, header { background: white; } main section:not(.hero) { display: block; padding: 1rem 0; } h2 { margin-bottom: .6rem; } .hero { padding-block: 1rem; } h1 { font-size: 2.6rem; } .papers li { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<header><nav class="shell" aria-label="Main navigation"><a href="#top"><strong>Tim Campion</strong></a><ul><li><a href="#research">Research</a></li><li><a href="#papers">Papers</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
+<main class="shell" id="top">
+<section class="hero" aria-labelledby="name">
+<p class="eyebrow">Mathematics</p>
+<h1 id="name">Tim Campion</h1>
+<p class="intro">I work in higher category theory and homotopy theory.</p>
+<p class="bio">I was a postdoctoral fellow at Johns Hopkins University from 2021 to 2025. I received my Ph.D. from the University of Notre Dame in 2021, advised by Chris Schommer-Pries.</p>
+<ul class="links" aria-label="Find me online"><li><a href="mailto:timcampionmath@gmail.com">Email</a></li><li><a href="https://mathoverflow.net/users/2362/tim-campion">MathOverflow</a></li><li><a href="#papers">Publications and preprints</a></li></ul>
+</section>
+<section id="research" aria-labelledby="research-heading">
+<h2 id="research-heading">Research</h2>
+<div class="details"><p>In higher category theory, I study how to model higher categories and compose higher morphisms. My work uses cubical models and includes pasting theorems and the Gray tensor product.</p><p>In stable homotopy theory, I study equivariant duality and the relationship between rank functions on finite spectra and chromatic nilpotence.</p></div>
+</section>
+<section id="papers" aria-labelledby="papers-heading">
+<h2 id="papers-heading">Papers</h2>
+<div>
+<h3>Publications</h3>
+<ul class="papers">
+<li><strong>Non-trivial higher homotopy of first-order theories</strong><span>With Jinhe Ye. <i>Journal of Symbolic Logic</i> 91 (2026).</span> <a href="https://doi.org/10.1017/jsl.2024.3" aria-label="Journal version of Non-trivial higher homotopy of first-order theories">Journal</a> · <a href="https://arxiv.org/abs/2306.12011" aria-label="arXiv version of Non-trivial higher homotopy of first-order theories">arXiv</a></li>
+<li><strong>A cubical model for (∞, n)-categories</strong><span>With Chris Kapulkin and Yuki Maehara. <i>Geometry &amp; Topology</i> 29 (2025).</span> <a href="https://doi.org/10.2140/gt.2025.29.1115" aria-label="Journal version of A cubical model for (∞, n)-categories">Journal</a> · <a href="https://arxiv.org/abs/2005.07603" aria-label="arXiv version of A cubical model for (∞, n)-categories">arXiv</a></li>
+<li><strong>Classifying spaces and the Lascar group</strong><span>With Greg Cousins and Jinhe Ye. <i>Journal of Symbolic Logic</i> 86 (2021).</span> <a href="https://doi.org/10.1017/jsl.2021.74" aria-label="Journal version of Classifying spaces and the Lascar group">Journal</a> · <a href="https://arxiv.org/abs/1809.04915" aria-label="arXiv version of Classifying spaces and the Lascar group">arXiv</a></li>
+<li><strong>Homotopy types of abstract elementary classes</strong><span>With Jinhe Ye. <i>Journal of Pure and Applied Algebra</i> 225 (2021).</span> <a href="https://doi.org/10.1016/j.jpaa.2020.106461" aria-label="Journal version of Homotopy types of abstract elementary classes">Journal</a> · <a href="https://arxiv.org/abs/1909.07965" aria-label="arXiv version of Homotopy types of abstract elementary classes">arXiv</a></li>
+<li><strong>Colimit-dense subcategories</strong><span>With Jiří Adámek, Andrew Brooke-Taylor, Leonid Positselski, and Jiří Rosický. <i>Commentationes Mathematicae Universitatis Carolinae</i> 60 (2019).</span> <a href="https://doi.org/10.14712/1213-7243.2019.021" aria-label="Journal version of Colimit-dense subcategories">Journal</a> · <a href="https://arxiv.org/abs/1812.10649" aria-label="arXiv version of Colimit-dense subcategories">arXiv</a></li>
+</ul>
+<h3 class="preprints">Preprints</h3>
+<ul class="papers">
+<li><a href="https://arxiv.org/abs/2311.00205">The lax Gray tensor product of (∞, n)-categories</a></li>
+<li><a href="https://arxiv.org/abs/2311.00200">An (∞, n)-categorical pasting theorem</a></li>
+<li><a href="https://arxiv.org/abs/2304.05965">A model-independent Gray tensor product for (∞, 2)-categories</a><br><span>With Yuki Maehara.</span></li>
+<li><a href="https://arxiv.org/abs/2303.06206">Cubical sites as Eilenberg–Zilber categories</a></li>
+<li><a href="https://arxiv.org/abs/2302.04207">Free duals and a new universal property for stable equivariant homotopy theory</a></li>
+<li><a href="https://arxiv.org/abs/2209.09376">Cubes are dense in (∞, ∞)-categories</a></li>
+</ul>
+</div>
+</section>
+<section id="contact" aria-labelledby="contact-heading">
+<h2 id="contact-heading">Contact</h2>
+<div class="details"><p><a href="mailto:timcampionmath@gmail.com">timcampionmath@gmail.com</a></p><p>I’ve contributed to <a href="https://mathoverflow.net/users/2362/tim-campion">MathOverflow</a> since 2009 and served as a moderator and board member from 2021 to 2024.</p></div>
+</section>
+</main>
+<footer class="shell">Tim Campion</footer>
+</body>
+</html>
